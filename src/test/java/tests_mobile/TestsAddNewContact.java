@@ -453,4 +453,6 @@ public class TestsAddNewContact extends TestBase{
         ErrorScreen errorScreen = new ErrorScreen(driver);
         Assert.assertTrue(errorScreen.isAnyErrorDisplayed(10));
     }
+
+
 }
